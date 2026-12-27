@@ -1,0 +1,3 @@
+# Verified tests — 2026-12-27
+
+Existing source commit 82ecb06a57478bd283bfd240c8ddd6fad2c044df, Go 1.26.0 Linux amd64, existing SDK v0.1.0. Untagged `go test -p=2 ./...` passed, including new S7 configuration/discovery/binding/read-only guard/unbind tests (stub driver). Tagged PLC4Go regression is being compiled separately; no tagged evidence yet. No S7 wire simulation, physical PLC, production platform installation, Docker build or signed package performed. Existing connector must be upgraded to SDK v1.1.0 and current installer package tested separately before asserting current marketplace readiness.

@@ -46,7 +46,7 @@ func (h *handler) FormConfig(context.Context) (sdk.FormConfig, error) {
 			"connection_string": map[string]any{
 				"type":        "string",
 				"title":       "PLC4X 连接串",
-				"description": "例如 modbus-tcp://192.168.1.10:502?unit-identifier=1、s7://192.168.1.20、opcua://host:4840/path",
+				"description": "例如 modbus-tcp://192.168.1.10:502?unit-identifier=1、s7://192.168.1.20（S7读取）",
 			},
 			"poll_interval_seconds": map[string]any{
 				"type":        "integer",
